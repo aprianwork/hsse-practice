@@ -1,0 +1,6 @@
+incident_id,site_name,incident_date,severity,reported_by,injured_count
+INC-008,Site Jakarta,2026-11-10,Minor,Lina,0
+INC-009,site balikpapan,12/11/2026,major,Rudi,3
+INC-010,Site Jakarta,15 Nov 2026,Critical,,1
+INC-011,Balikpapan,2026-11-18,Minor,Maya,0
+INC-012,Site Jakarta,2026-11-20,Major,Joko,2
